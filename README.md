@@ -1,40 +1,161 @@
-<h1 align="center">Hi 👋, I'm Ravi Kumar Pandit</h1>
-<h3 align="center">A passionate MERN developer from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ravikrp208&label=Profile%20views&color=0e75b6&style=flat" alt="ravikrp208" /> </p>
+<!-- PROFILE HEADER -->
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ravikrp208" alt="ravikrp208" /></a> </p>
+# 👋 Hi, I'm Ravi Kumar Pandit
 
-- 🔭 I’m currently working on [cab-services-Tourist](https://github.com/Ravikrp208/cab-services-Tourist)
+### 🚀 MERN Stack Developer | Backend Developer | Full Stack Developer
 
-- 🌱 I’m currently learning **Content Creation, Python**
+Building scalable web applications, exploring new technologies, and solving real-world problems.
 
-- 👯 I’m looking to collaborate on [Backend](https://github.com/Ravikrp208/Backend)
+<img src="https://komarev.com/ghpvc/?username=Ravikrp208&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
 
-- 🤝 I’m looking for help with [Backend](https://github.com/Ravikrp208/Backend)
+</div>
 
-- 👨‍💻 All of my projects are available at [https://portfolio-eight-swart-htossp9qxm.vercel.app/](https://portfolio-eight-swart-htossp9qxm.vercel.app/)
+---
 
-- 📝 I regularly write articles on [https://static-blog-app-rho.vercel.app/](https://static-blog-app-rho.vercel.app/)
+<!-- ANIMATED INTRO -->
+<div align="center">
 
-- 💬 Ask me about **Full Stack Developter**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;Backend+Developer;Building+Scalable+Web+Applications;Learning+Python+%26+AI;Always+Learning+Something+New" alt="Typing SVG"/>
 
-- 📫 How to reach me **@ravikrp208@gmail.com**
+</div>
 
-- ⚡ Fun fact **I am a Teacher**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/feed/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/feed/" height="30" width="40" /></a>
-<a href="https://fb.com/https://facebook.com/profile.php?id=100034920672948" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://facebook.com/profile.php?id=100034920672948" height="30" width="40" /></a>
-<a href="https://instagram.com/ravik_umar9228" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ravik_umar9228" height="30" width="40" /></a>
-</p>
+## 👨‍💻 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+- 🔭 Currently working on [Cab Services Tourist](https://github.com/Ravikrp208/cab-services-Tourist)
+- 🌱 Currently learning **Content Creation, Python, and Generative AI**
+- 👯 Looking to collaborate on [Backend Projects](https://github.com/Ravikrp208/Backend)
+- 💬 Ask me about **MERN Stack, Node.js, Express.js, REST APIs, and Backend Development**
+- 📝 I regularly write articles on my [Blog](https://static-blog-app-rho.vercel.app/)
+- 🌐 Explore my [Portfolio](https://portfolio-eight-swart-htossp9qxm.vercel.app/)
+- 📫 Reach me at **ravikrp208@gmail.com**
+- ⚡ Fun fact: **I am a Teacher!**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ravikrp208&show_icons=true&locale=en&layout=compact" alt="ravikrp208" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ravikrp208&show_icons=true&locale=en" alt="ravikrp208" /></p>
+## 🛠️ Tech Stack & Tools
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ravikrp208&" alt="ravikrp208" /></p>
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,c,cpp,php" />
+
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,sass" />
+
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,redis,firebase" />
+
+### Tools & DevOps
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,aws,gcp,postman,figma" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://gitshine.com/card/Ravikrp208" width="95%" alt="GitHub Analytics Card"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Ravikrp208&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Stats"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravikrp208&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" alt="Top Languages"/>
+
+</div>
+
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Ravikrp208&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/00D9FF/Ravikrp208" width="95%" alt="GitHub Contribution Calendar"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://gitshine.com/trophy?username=Ravikrp208&theme=darkhub&no-frame=true&margin-w=8" width="95%" alt="GitHub Trophies"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/Ravikrp208/cab-services-Tourist">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Ravikrp208&repo=cab-services-Tourist&theme=tokyonight&hide_border=true" alt="Cab Services Tourist"/>
+</a>
+
+<a href="https://github.com/Ravikrp208/Backend">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Ravikrp208&repo=Backend&theme=tokyonight&hide_border=true" alt="Backend Projects"/>
+</a>
+
+</div>
+
+<div align="center">
+
+### 📂 Explore More Projects
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/Ravikrp208?tab=repositories)
+
+</div>
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Ravikrp208">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/ravik_umar9228/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:ravikrp208@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Code. Learn. Build. Repeat."
+
+⭐ **If you like my work, consider starring my repositories!**
+
+</div>
